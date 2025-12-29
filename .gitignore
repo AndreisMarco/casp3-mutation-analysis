@@ -1,0 +1,16 @@
+.gitgnore
+# Exclude heavy model outputs
+*.cif
+*.pdb
+*.npy
+*.json
+*.state
+
+# Exclude large temporary data and archives
+*.xcf
+tmp.pse
+
+# Keep the report and images for the README
+!report.pdf
+!**/*.png
+!**/*.pdf

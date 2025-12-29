@@ -1,0 +1,27 @@
+My structure is has 210 aa cropped from the front (prodomain):
+Important residue in active site of CASP8 to bind to IETD target sequence.
+
+Distances between aminoacids of the active site and target IETD sequence.
+Exp = experimental (PDB ID: 1QTN)
+Pr1 = predicted with whole CASP8
+Pr2 = predicted with CASP8 subunits divided
+
+	Exp - Pr1 - Pr2
+1)  1.8 - 2.3 - 2.2 - Cys150 [C360] forms a covalent bond with C beta of D175
+2)  3.2 - 4.1 - 3.5 - Cys150 [C360] binds to O of carbon beta to D175
+3)  2.9 - 3.5 - 3.3 - Arg50  [R260] binds to D175 on the O^-
+4)  2.8 - 3.2 - 3.4 - Arg50  [R260] binds to D175 on the ketone
+5)  3.0 - 3.8 - 4.5 - Arg203 [R413] binds to D175 on the O^-
+6)  2.8 - 2.8 - 4.2 - Arg203 [R413] binds to D175 on the O^-
+7)  4.7 - 5.0 - 3.3 - Arg203 [R413] binds to E173 on the O^-
+8)  2.9 - 5.1 - 5.0 - Arg203 [R413] binds to N alpha of E173
+9)  2.8 - 3.9 - 4.5 - Arg203 [R413] binds to O of carbon beta of E173
+10) 2.8 - 3.5 - 3.5- Gln148 [Q358] binds to D175 on the ketone
+11) 2.7 - 5.3 - 4.6 - His107 [H317] binds to O of carbon beta to D175
+12) 3.5 - 5.8 - 5.3 - Gly108 [G318] binds to O of carbon beta to D175 
+13) 2.9 - 3.3 - 3.0 - Ser201 [S411] binds to the N alpha of D175
+
+Charachterization of binding site through inhibitors: 
+https://www.sciencedirect.com/science/article/pii/S1570963910001329?via%3Dihub#fig1
+
+

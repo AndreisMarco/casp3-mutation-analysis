@@ -1,0 +1,4 @@
+My complex is composed of:
+CASP3		does not need any changes
+CASP8_p18	needs aminoacid renumbering changed to start from 211
+CASP8_p10	needs aminoacid renumbering changed to start from 285
